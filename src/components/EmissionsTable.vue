@@ -21,10 +21,12 @@ const emit = defineEmits(['sort'])
 const { t, locale } = useI18n()
 
 const columns = [
-  { key: 'company', labelKey: 'table.company', numeric: false },
-  { key: 'country', labelKey: 'table.country', numeric: false },
-  { key: 'sector', labelKey: 'table.sector', numeric: false },
-  { key: 'emissions', labelKey: 'table.emissions', numeric: true },
+  { key: 'company', labelKey: 'table.company', cellClass: '' },
+  { key: 'country', labelKey: 'table.country', cellClass: '' },
+  // Auf sehr schmalen Bildschirmen wird die Branche unter dem Namen angezeigt,
+  // damit die Emissionsspalte ohne seitliches Scrollen sichtbar bleibt.
+  { key: 'sector', labelKey: 'table.sector', cellClass: 'd-none d-sm-table-cell' },
+  { key: 'emissions', labelKey: 'table.emissions', cellClass: 'text-end' },
 ]
 
 // aria-sort wird nur an der aktuell sortierten Spalte gesetzt.
@@ -53,7 +55,7 @@ function sortIndicator(key) {
             v-for="column in columns"
             :key="column.key"
             scope="col"
-            :class="{ 'text-end': column.numeric }"
+            :class="column.cellClass"
             :aria-sort="ariaSort(column.key)"
           >
             <button
@@ -79,9 +81,14 @@ function sortIndicator(key) {
         >
           <!-- <bdi> isoliert die Schreibrichtung des Namens, damit z. B. lateinische
                Namen mit Satzzeichen auch in arabischer Umgebung korrekt erscheinen. -->
-          <td><bdi>{{ row.company }}</bdi></td>
+          <td>
+            <bdi class="company-name">{{ row.company }}</bdi>
+            <span class="sector-inline d-sm-none">{{ t(`sectors.${row.sector}`) }}</span>
+          </td>
           <td>{{ getCountryName(row.countryCode, locale) }}</td>
-          <td>{{ t(`sectors.${row.sector}`) }}</td>
+          <td class="d-none d-sm-table-cell">
+            {{ t(`sectors.${row.sector}`) }}
+          </td>
           <td class="text-end numeric-cell">
             {{ formatEmissions(row.emissionsMt, locale) }}
           </td>

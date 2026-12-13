@@ -247,6 +247,20 @@ body {
   .emissions-table th {
     padding: 0.4rem 0.35rem;
   }
+
+  .emissions-table th {
+    white-space: normal;
+  }
+
+  .sort-button {
+    text-align: start;
+  }
+}
+
+.sector-inline {
+  display: block;
+  font-size: 0.8125rem;
+  color: #495057;
 }
 
 /* Fußbereich mit rechtlichen Hinweisen */

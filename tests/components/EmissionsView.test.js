@@ -18,7 +18,7 @@ async function mountView() {
 }
 
 const bodyRows = (wrapper) => wrapper.findAll('tbody tr')
-const firstCompany = (wrapper) => wrapper.find('tbody tr td').text()
+const firstCompany = (wrapper) => wrapper.find('tbody tr .company-name').text()
 
 describe('EmissionsView', () => {
   beforeEach(() => {
@@ -37,7 +37,7 @@ describe('EmissionsView', () => {
   it('filtert nach Unternehmen', async () => {
     const wrapper = await mountView()
     await wrapper.find('#company-filter').setValue('Mithal')
-    const companies = bodyRows(wrapper).map((row) => row.find('td').text())
+    const companies = bodyRows(wrapper).map((row) => row.find('.company-name').text())
     expect(companies.length).toBeGreaterThan(0)
     expect(companies.every((name) => name.includes('Mithal'))).toBe(true)
   })

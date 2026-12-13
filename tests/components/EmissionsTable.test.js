@@ -48,7 +48,7 @@ describe('EmissionsTable', () => {
       rows: [{ id: 99, company: payload, countryCode: 'DE', sector: 'energy', emissionsMt: 1 }],
     })
     const cell = wrapper.find('tbody td')
-    expect(cell.text()).toBe(payload)
+    expect(cell.find('.company-name').text()).toBe(payload)
     expect(cell.find('script').exists()).toBe(false)
     expect(cell.find('img').exists()).toBe(false)
     expect(cell.find('svg').exists()).toBe(false)
