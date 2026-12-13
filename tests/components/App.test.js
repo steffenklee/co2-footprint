@@ -34,7 +34,7 @@ describe('Seitenaufbau', () => {
     const { wrapper } = await mountApp()
     expect(wrapper.find('main#main-content').exists()).toBe(true)
     const footerLinks = wrapper.findAll('footer nav a').map((link) => link.text())
-    expect(footerLinks).toEqual(['Impressum', 'Datenschutz'])
+    expect(footerLinks).toEqual(['Impressum', 'Datenschutz', 'Lizenzen'])
     expect(wrapper.find('footer').text()).toContain('fiktiv')
   })
 

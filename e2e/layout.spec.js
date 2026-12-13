@@ -11,7 +11,7 @@ for (const [name, viewport] of Object.entries(VIEWPORTS)) {
         await page.goto(path)
         await expect(page.locator('header .brand-title')).toBeVisible()
         await expect(page.locator('main h1')).toBeVisible()
-        await expect(page.locator('footer nav a')).toHaveCount(2)
+        await expect(page.locator('footer nav a')).toHaveCount(3)
 
         const overflow = await page.evaluate(
           () => document.documentElement.scrollWidth - window.innerWidth,
@@ -77,3 +77,12 @@ for (const [name, viewport] of Object.entries(VIEWPORTS)) {
     })
   })
 }
+
+test('Lizenzhinweise der Bibliotheken werden mit ausgeliefert', async ({ request }) => {
+  const response = await request.get('third-party-licenses.txt')
+  expect(response.status()).toBe(200)
+  const text = await response.text()
+  for (const name of ['vue ', 'vue-router ', 'bootstrap ', 'Permission is hereby granted']) {
+    expect(text).toContain(name)
+  }
+})

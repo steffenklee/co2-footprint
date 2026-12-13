@@ -4,6 +4,8 @@ import { useI18n } from '../composables/useI18n.js'
 
 const { t } = useI18n()
 const year = computed(() => new Date().getFullYear())
+// Lizenzhinweise der eingesetzten Bibliotheken (wird beim Build erzeugt)
+const licensesUrl = `${import.meta.env.BASE_URL}third-party-licenses.txt`
 </script>
 
 <template>
@@ -32,6 +34,9 @@ const year = computed(() => new Date().getFullYear())
               <RouterLink :to="{ name: 'privacy' }">
                 {{ t('footer.privacy') }}
               </RouterLink>
+            </li>
+            <li>
+              <a :href="licensesUrl">{{ t('footer.licenses') }}</a>
             </li>
           </ul>
         </nav>

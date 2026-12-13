@@ -20,6 +20,7 @@ export default {
     legalLabel: 'Legal information',
     imprint: 'Legal notice',
     privacy: 'Privacy',
+    licenses: 'Licences',
     disclaimer: 'Student project: the organisation and all emissions data on this website are fictitious.',
     copyright: '© {year} Klimatransparenz Musterstadt e. V. (fictitious)',
   },
@@ -205,7 +206,7 @@ export default {
     hosting: {
       heading: 'Hosting',
       paragraphs: [
-        'The website is provided via GitHub Pages (GitHub, Inc.). When the site is accessed, the provider processes technically necessary connection data such as the IP address.',
+        'The website is provided via GitHub Pages (GitHub, Inc.). According to the provider, visitors’ IP addresses are logged and stored for security purposes when the site is accessed.',
         'Further information can be found in GitHub’s privacy statement.',
       ],
     },
