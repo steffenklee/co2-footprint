@@ -1,0 +1,28 @@
+# Abhängigkeiten und Build-Ergebnisse
+node_modules/
+dist/
+
+# Testergebnisse und Berichte
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Umgebungsvariablen und lokale Einstellungen
+.env
+.env.*
+!.env.example
+*.local
+
+# Protokolle
+npm-debug.log*
+*.log
+
+# Editor- und Betriebssystemdateien
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
