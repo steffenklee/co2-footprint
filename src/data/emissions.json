@@ -1,0 +1,33 @@
+{
+  "note": "Fiktive Beispieldaten für ein Studienprojekt. Unternehmen und Werte sind frei erfunden. Die Namen enthalten das Wort für 'Beispiel' in verschiedenen Sprachen.",
+  "unit": "Mio. t CO2 pro Jahr",
+  "reportingYear": 2025,
+  "records": [
+    { "id": 1, "company": "Muster Energie AG", "countryCode": "DE", "sector": "energy", "emissionsMt": 62.4 },
+    { "id": 2, "company": "Beispiel Stahl GmbH", "countryCode": "DE", "sector": "steel", "emissionsMt": 21.7 },
+    { "id": 3, "company": "Muster Chemie SE", "countryCode": "DE", "sector": "chemicals", "emissionsMt": 14.9 },
+    { "id": 4, "company": "Beispiel Zement AG", "countryCode": "DE", "sector": "cement", "emissionsMt": 9.3 },
+    { "id": 5, "company": "Exemple Ciment SA", "countryCode": "FR", "sector": "cement", "emissionsMt": 11.2 },
+    { "id": 6, "company": "Exemple Aviation SA", "countryCode": "FR", "sector": "aviation", "emissionsMt": 13.8 },
+    { "id": 7, "company": "Przykład Energia S.A.", "countryCode": "PL", "sector": "energy", "emissionsMt": 47.5 },
+    { "id": 8, "company": "Eksempel Shipping ASA", "countryCode": "NO", "sector": "shipping", "emissionsMt": 8.6 },
+    { "id": 9, "company": "Example Power Corp.", "countryCode": "US", "sector": "energy", "emissionsMt": 88.1 },
+    { "id": 10, "company": "Sample Motors Inc.", "countryCode": "US", "sector": "automotive", "emissionsMt": 18.4 },
+    { "id": 11, "company": "Example Air Lines Inc.", "countryCode": "US", "sector": "aviation", "emissionsMt": 24.9 },
+    { "id": 12, "company": "Example Oil Sands Ltd.", "countryCode": "CA", "sector": "oilgas", "emissionsMt": 31.6 },
+    { "id": 13, "company": "Exemplo Mineração S.A.", "countryCode": "BR", "sector": "mining", "emissionsMt": 16.3 },
+    { "id": 14, "company": "Exemplo Siderurgia S.A.", "countryCode": "BR", "sector": "steel", "emissionsMt": 19.8 },
+    { "id": 15, "company": "Shili Steel Co., Ltd.", "countryCode": "CN", "sector": "steel", "emissionsMt": 94.7 },
+    { "id": 16, "company": "Shili Power Group Co., Ltd.", "countryCode": "CN", "sector": "energy", "emissionsMt": 120.5 },
+    { "id": 17, "company": "Udaharan Cement Ltd.", "countryCode": "IN", "sector": "cement", "emissionsMt": 27.4 },
+    { "id": 18, "company": "Udaharan Power Ltd.", "countryCode": "IN", "sector": "energy", "emissionsMt": 71.2 },
+    { "id": 19, "company": "Mihon Chemicals K.K.", "countryCode": "JP", "sector": "chemicals", "emissionsMt": 12.6 },
+    { "id": 20, "company": "Mihon Steel Corp.", "countryCode": "JP", "sector": "steel", "emissionsMt": 35.9 },
+    { "id": 21, "company": "Sample Mining Pty Ltd", "countryCode": "AU", "sector": "mining", "emissionsMt": 22.1 },
+    { "id": 22, "company": "Voorbeeld Coal Ltd.", "countryCode": "ZA", "sector": "energy", "emissionsMt": 58.3 },
+    { "id": 23, "company": "Mithal Petrochemicals Co.", "countryCode": "SA", "sector": "chemicals", "emissionsMt": 41.7 },
+    { "id": 24, "company": "Mithal Oil Co.", "countryCode": "SA", "sector": "oilgas", "emissionsMt": 66.8 },
+    { "id": 25, "company": "Namudhaj Aluminium PJSC", "countryCode": "AE", "sector": "aluminium", "emissionsMt": 23.5 },
+    { "id": 26, "company": "Mithal Cement S.A.E.", "countryCode": "EG", "sector": "cement", "emissionsMt": 10.9 }
+  ]
+}
